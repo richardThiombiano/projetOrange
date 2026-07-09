@@ -1,0 +1,90 @@
+[project]
+name = "Langgraph_opentelemetry_test"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">3.14,<3.16"
+dependencies = [
+ "blake3==1.0.8",
+ "deepagents==0.6.4",
+ "firecrawl==4.28.2",
+ "langchain==1.3.2",
+ "langchain-community==0.4.2",
+ "langchain-core==1.4.0",
+ "langchain-huggingface==1.2.2",
+ "langchain-openai==1.2.2",
+ "langchain-qdrant==1.1.0",
+ "langchain-text-splitters==1.1.2",
+ "langgraph==1.2.2",
+ "loguru==0.7.3",
+ "mlflow[auth]==3.12.0",
+ "nest-asyncio==1.6.0",
+ "numpy==2.4.6",
+ "openai==2.38.0",
+ "opentelemetry-exporter-otlp==1.42.1",
+ "opentelemetry-sdk==1.42.1",
+ "pandas==2.3.3",
+ "polars==1.41.1",
+ "pydantic==2.13.4",
+ "pydantic-settings==2.14.1",
+ "pymupdf==1.27.2.3",
+ "sentence-transformers==5.5.1",
+ "wrapt==1.17.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ipykernel",
+    "nb-clean",
+    "prek",
+    "pytest",
+]
+
+# [[tool.uv.index]]
+# name = "internal-proxy"
+# url = "https://repos.tech.orange/artifactory/api/pypi/pythonproxy/simple"
+
+[dependency-groups]
+dev = [
+    "deptry>=0.24.0",
+    "iprogress==0.4",
+    "ipykernel>=7.1.0",
+    "ipython==9.13.0",
+    "ipywidgets==8.1.8",
+    "nb-clean==4.0.1",
+    "pip-audit>=2.10.0",
+]
+
+[tool.uv]
+#exclude-newer = "3 days"
+add-bounds = "exact"
+exclude-dependencies = [
+    "nvidia-cublas",
+    "nvidia-cuda-runtime",
+    "nvidia-cudnn",
+    "nvidia-nccl",
+    "nvidia-nvjitlink",
+    "nvidia-nvtx",
+    "nvidia-cuda-cupti",
+    "nvidia-cuda-nvrtc",
+    "nvidia-cufft",
+    "nvidia-curand",
+    "nvidia-cusolver",
+    "nvidia-cusparse",
+    "nvidia-cusparselt",
+    "nvidia-nvshmem",
+    "nvidia-cublas-cu13",
+    "nvidia-cuda-runtime-cu13",
+    "nvidia-cudnn-cu13",
+    "nvidia-nccl-cu13",
+    "nvidia-nvjitlink-cu13",
+    "nvidia-nvtx-cu13",
+    "nvidia-cuda-cupti-cu13",
+    "nvidia-cuda-nvrtc-cu13",
+    "nvidia-cufft-cu13",
+    "nvidia-curand-cu13",
+    "nvidia-cusolver-cu13",
+    "nvidia-cusparse-cu13",
+    "nvidia-cusparselt-cu13",
+    "nvidia-nvshmem-cu13"
+]

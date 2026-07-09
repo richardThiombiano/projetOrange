@@ -1,0 +1,73 @@
+{
+  "telemetry.telemetryLevel": "off",
+  "workbench.colorTheme": "Mermaid Light",
+  "editor.fontFamily": "Fira Code",
+  "editor.codeLensFontFamily": "Fira Code",
+  "editor.defaultFormatter": "charliermarsh.ruff",
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.codeActionsOnSave": {
+      "source.organizeImports.ruff": "explicit"
+    },
+    "editor.formatOnSave": true
+  },
+  "notebook.defaultFormatter": "charliermarsh.ruff",
+  "ruff.trace.server": "verbose",
+  "ruff.format.preview": true,
+  "notebook.formatOnSave.enabled": true,
+  "jupyter.askForKernelRestart": false,
+  "python.defaultInterpreterPath": "/opt/Homebrew/bin/python3",
+  "ruff.lineLength": 120,
+  "ruff.nativeServer": "on",
+  "python.analysis.indexing": true,
+  "python.analysis.extraPaths": ["./src", "./lib"],
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.packageIndexDepths": [
+
+    {
+      "name": "sklearn",
+      "depth": 2
+    },
+    {
+      "name": "matplotlib",
+      "depth": 2
+    },
+    {
+      "name": "scipy",
+      "depth": 2
+    },
+    {
+      "name": "django",
+      "depth": 2
+    },
+    {
+      "name": "flask",
+      "depth": 2
+    },
+    {
+      "name": "fastapi",
+      "depth": 2
+    }
+  ],
+  "pylint.enabled": false,
+  "python.analysis.autoFormatStrings": true,
+  "python.languageServer": "Pylance",
+  "autoDocstring.docstringFormat": "sphinx",
+  "autoDocstring.startOnNewLine": true,
+  "git.enableSmartCommit": true,
+  "workbench.tree.indent": 15,
+  "chat.editing.alwaysSaveWithGeneratedChanges": true,
+  "[markdown]": {
+    "editor.defaultFormatter": "DavidAnson.vscode-markdownlint"
+  },
+  "hediet.vscode-drawio.resizeImages": null,
+  "github.copilot.selectedCompletionModel": "",
+  "docker.extension.dockerEngineAvailabilityPrompt": false,
+  "camouflage.enabled": false,
+  "git.openRepositoryInParentFolders": "never",
+  "update.showReleaseNotes": false,
+  "workbench.iconTheme": "office-material-icon-theme",
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "chat.viewSessions.orientation": "stacked",
+
+}

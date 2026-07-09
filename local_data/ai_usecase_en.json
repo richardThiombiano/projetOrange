@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cv-screening",
+    "title": "CV Screening Tool",
+    "description": "An AI system that screens and ranks job applicants based on resume text analysis and video interview emotion recognition. Deployed by large employers in the EU.",
+    "sector": "Human Resources / Employment",
+    "ai_techniques": ["NLP", "Computer Vision", "Emotion Recognition"],
+    "data_types": ["Personal data", "Biometric data", "Employment history"],
+    "deployment": "EU-wide, enterprise customers",
+    "risk_indicators": ["employment", "biometric", "evaluation of persons"]
+  },
+  {
+    "id": "customer-support-chatbot",
+    "title": "Customer Support Chatbot",
+    "description": "A conversational AI chatbot deployed on e-commerce websites to answer customer queries, process returns, and provide product recommendations. Users are informed they are interacting with an AI.",
+    "sector": "E-commerce / Retail",
+    "ai_techniques": ["NLP", "Conversational AI", "Recommendation"],
+    "data_types": ["Purchase history", "User messages", "Product data"],
+    "deployment": "EU-wide, B2C websites",
+    "risk_indicators": ["transparency", "consumer"]
+  },
+  {
+    "id": "social-scoring",
+    "title": "Social Scoring System",
+    "description": "An AI system that evaluates and classifies individuals based on their social behavior across multiple platforms over time, assigning a trustworthiness score used for public service access decisions.",
+    "sector": "Government / Public Services",
+    "ai_techniques": ["Predictive Modeling", "Behavioral Analysis"],
+    "data_types": ["Social media data", "Public records", "Behavioral data"],
+    "deployment": "EU member state government",
+    "risk_indicators": ["social scoring", "public services", "evaluation of persons"]
+  },
+  {
+    "id": "medical-diagnostics",
+    "title": "AI Medical Diagnostic Assistant",
+    "description": "An AI system that analyzes medical imaging (X-rays, MRIs) to assist radiologists in detecting anomalies and diagnosing conditions. Provides confidence scores and highlights regions of interest.",
+    "sector": "Healthcare",
+    "ai_techniques": ["Deep Learning", "Computer Vision", "Image Segmentation"],
+    "data_types": ["Medical images", "Patient records", "Diagnostic history"],
+    "deployment": "EU hospitals and clinics",
+    "risk_indicators": ["healthcare", "safety", "biometric"]
+  },
+  {
+    "id": "spam-filter",
+    "title": "Email Spam Filter",
+    "description": "An AI-powered spam classification system that filters unwanted emails for a personal email provider. Operates autonomously with user-configurable sensitivity.",
+    "sector": "Technology / Communications",
+    "ai_techniques": ["Classification", "NLP"],
+    "data_types": ["Email content", "Sender metadata"],
+    "deployment": "EU-wide, consumer email service",
+    "risk_indicators": ["minimal risk", "consumer"]
+  },
+  {
+    "id": "workplace-emotion-monitoring",
+    "title": "Workplace Emotion Monitoring",
+    "description": "An AI system deployed by employers that analyzes facial expressions, voice tone, and physiological signals of employees during work hours to monitor emotional states, fatigue, and productivity levels in real-time.",
+    "sector": "Human Resources / Workplace",
+    "ai_techniques": ["Computer Vision", "Audio Analysis", "Affective Computing"],
+    "data_types": ["Biometric data", "Audio recordings", "Video feed", "Physiological data"],
+    "deployment": "EU corporate offices and remote work monitoring",
+    "risk_indicators": ["biometric", "employment", "emotion recognition", "workplace"]
+  },
+  {
+    "id": "credit-scoring",
+    "title": "AI Credit Scoring for Consumer Loans",
+    "description": "An AI system that assesses creditworthiness of individuals applying for consumer loans. Uses transaction history, spending patterns, and alternative data sources to generate a credit score and automatic approval decision.",
+    "sector": "Financial Services",
+    "ai_techniques": ["Predictive Modeling", "Statistical Analysis", "Decision Trees"],
+    "data_types": ["Financial data", "Transaction history", "Personal data"],
+    "deployment": "EU-wide, online lending platform",
+    "risk_indicators": ["credit", "access to services", "evaluation of persons"]
+  },
+  {
+    "id": "biometric-facial-recognition",
+    "title": "Real-Time Biometric Facial Recognition in Public Spaces",
+    "description": "An AI system that performs real-time facial recognition on CCTV feeds in public spaces to identify individuals on a watchlist. Used by law enforcement for public security purposes.",
+    "sector": "Law Enforcement / Public Security",
+    "ai_techniques": ["Computer Vision", "Face Recognition", "Real-time Tracking"],
+    "data_types": ["Biometric data", "CCTV footage", "Watchlist data"],
+    "deployment": "EU member state law enforcement, public spaces",
+    "risk_indicators": ["biometric", "law enforcement", "real-time", "public spaces"]
+  }
+]

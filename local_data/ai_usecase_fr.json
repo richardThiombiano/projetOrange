@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cv-screening",
+    "title": "Outil de tri de CV",
+    "description": "Un système d'IA qui analyse et classe les candidatures en fonction du texte des CV et de la reconnaissance des émotions lors d'entretiens vidéo. Déployé par de grands employeurs dans l'UE.",
+    "sector": "Ressources Humaines / Emploi",
+    "ai_techniques": ["TALN", "Vision par ordinateur", "Reconnaissance des émotions"],
+    "data_types": ["Données personnelles", "Données biométriques", "Historique professionnel"],
+    "deployment": "UE, clients entreprises",
+    "risk_indicators": ["emploi", "biométrique", "évaluation des personnes"]
+  },
+  {
+    "id": "customer-support-chatbot",
+    "title": "Chatbot Service Client",
+    "description": "Un chatbot conversationnel déployé sur des sites e-commerce pour répondre aux questions des clients, traiter les retours et recommander des produits. Les utilisateurs sont informés qu'ils interagissent avec une IA.",
+    "sector": "E-commerce / Vente au détail",
+    "ai_techniques": ["TALN", "IA conversationnelle", "Recommandation"],
+    "data_types": ["Historique d'achats", "Messages utilisateurs", "Données produits"],
+    "deployment": "UE, sites B2C",
+    "risk_indicators": ["transparence", "consommateur"]
+  },
+  {
+    "id": "social-scoring",
+    "title": "Système de notation sociale",
+    "description": "Un système d'IA qui évalue et classe les individus en fonction de leur comportement social sur plusieurs plateformes, attribuant un score de confiance utilisé pour l'accès aux services publics.",
+    "sector": "Gouvernement / Services publics",
+    "ai_techniques": ["Modélisation prédictive", "Analyse comportementale"],
+    "data_types": ["Données de réseaux sociaux", "Registres publics", "Données comportementales"],
+    "deployment": "Gouvernement d'un État membre de l'UE",
+    "risk_indicators": ["notation sociale", "services publics", "évaluation des personnes"]
+  },
+  {
+    "id": "medical-diagnostics",
+    "title": "Assistant de diagnostic médical par IA",
+    "description": "Un système d'IA qui analyse l'imagerie médicale (radiographies, IRM) pour aider les radiologues à détecter des anomalies et diagnostiquer des pathologies. Fournit des scores de confiance et met en évidence les zones d'intérêt.",
+    "sector": "Santé",
+    "ai_techniques": ["Apprentissage profond", "Vision par ordinateur", "Segmentation d'images"],
+    "data_types": ["Images médicales", "Dossiers patients", "Historique diagnostique"],
+    "deployment": "Hôpitaux et cliniques de l'UE",
+    "risk_indicators": ["santé", "sécurité", "biométrique"]
+  },
+  {
+    "id": "spam-filter",
+    "title": "Filtre anti-spam",
+    "description": "Un système de classification anti-spam par IA qui filtre les courriers indésirables pour un fournisseur de messagerie personnel. Fonctionne de manière autonome avec une sensibilité configurable.",
+    "sector": "Technologie / Communications",
+    "ai_techniques": ["Classification", "TALN"],
+    "data_types": ["Contenu des emails", "Métadonnées de l'expéditeur"],
+    "deployment": "UE, service de messagerie grand public",
+    "risk_indicators": ["risque minimal", "consommateur"]
+  },
+  {
+    "id": "workplace-emotion-monitoring",
+    "title": "Surveillance des émotions en milieu professionnel",
+    "description": "Un système d'IA déployé par les employeurs qui analyse les expressions faciales, le ton de la voix et les signaux physiologiques des employés pendant les heures de travail pour surveiller en temps réel les états émotionnels, la fatigue et la productivité.",
+    "sector": "Ressources Humaines / Milieu professionnel",
+    "ai_techniques": ["Vision par ordinateur", "Analyse audio", "Informatique affective"],
+    "data_types": ["Données biométriques", "Enregistrements audio", "Flux vidéo", "Données physiologiques"],
+    "deployment": "Bureaux d'entreprises et télétravail dans l'UE",
+    "risk_indicators": ["biométrique", "emploi", "reconnaissance des émotions", "milieu professionnel"]
+  },
+  {
+    "id": "credit-scoring",
+    "title": "Score de crédit par IA pour prêts à la consommation",
+    "description": "Un système d'IA qui évalue la solvabilité des personnes demandant des prêts à la consommation. Utilise l'historique des transactions, les habitudes de dépenses et des sources de données alternatives pour générer un score de crédit et une décision d'approbation automatique.",
+    "sector": "Services financiers",
+    "ai_techniques": ["Modélisation prédictive", "Analyse statistique", "Arbres de décision"],
+    "data_types": ["Données financières", "Historique des transactions", "Données personnelles"],
+    "deployment": "UE, plateforme de prêt en ligne",
+    "risk_indicators": ["crédit", "accès aux services", "évaluation des personnes"]
+  },
+  {
+    "id": "biometric-facial-recognition",
+    "title": "Reconnaissance faciale biométrique en temps réel dans les espaces publics",
+    "description": "Un système d'IA qui effectue une reconnaissance faciale en temps réel sur les flux de vidéosurveillance dans les espaces publics pour identifier les personnes inscrites sur une liste de surveillance. Utilisé par les forces de l'ordre pour la sécurité publique.",
+    "sector": "Forces de l'ordre / Sécurité publique",
+    "ai_techniques": ["Vision par ordinateur", "Reconnaissance faciale", "Suivi en temps réel"],
+    "data_types": ["Données biométriques", "Images de vidéosurveillance", "Données des listes de surveillance"],
+    "deployment": "Forces de l'ordre d'un État membre de l'UE, espaces publics",
+    "risk_indicators": ["biométrique", "forces de l'ordre", "temps réel", "espaces publics"]
+  }
+]
